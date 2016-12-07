@@ -18,3 +18,7 @@ Check delete
 # Edit an old page
 
 Check update slug data
+
+# Edit an old page
+
+Check duplicate page
