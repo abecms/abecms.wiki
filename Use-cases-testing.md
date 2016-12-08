@@ -9,8 +9,8 @@ Delete the page
 
 # Edit an old page
 
-Update slug data 
-Update image 
+Update slug data  
+Update image  
 Publishing workflow  
 
 # Edit an old page
