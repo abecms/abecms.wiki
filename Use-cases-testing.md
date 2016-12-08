@@ -1,20 +1,18 @@
 # Create a new page
 
-Check slug data  
-Check automatic prefill / refill  
-Check upload image  
-Check publishing workflow  
-Check delete
-
-
-# Edit an old page
-
-Check update slug data  
-Check automatic refill  
-Check upload image  
-Check publishing workflow  
-Check delete
+Check slug data
+Check automatic prefill 
+Refill  
+Upload image  
+Publishing workflow  
+Delete the page  
 
 # Edit an old page
 
-Check duplicate page
+Update slug data 
+Update image 
+Publishing workflow  
+
+# Edit an old page
+
+Duplicate page
